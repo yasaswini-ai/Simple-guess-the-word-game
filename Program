@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class GuessTheWordGame {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String hiddenWord = "programming";
+        String guess;
+        System.out.println("Guess the Hidden Word!");
+        do {
+            System.out.print("Enter your guess: ");
+            guess = sc.nextLine();
+            if (!guess.equalsIgnoreCase(hiddenWord)) {
+                System.out.println("Incorrect! Try Again.");
+            }
+        } while (!guess.equalsIgnoreCase(hiddenWord));
+        System.out.println("Congratulations! You guessed the correct word.");
+        sc.close();
+    }
+}
